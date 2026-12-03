@@ -3,7 +3,7 @@ const secoes = [
     titulo: "Taxas e anestesias",
     itens: [
       ["Taxa de Sala", 550],
-      ["Consulta", 900],
+      ["Consulta", 1000],
       ["Equipe de Analgesia (1h)", 2800],
       ["Equipe de Analgesia (2h)", 3080],
       ["Analgesia Inalatória – Óxido Nitroso", 600],
@@ -85,8 +85,8 @@ const secoes = [
   {
     titulo: "Toxina Botulínica",
     itens: [
-      ["Toxina Botulínica Full Face Feminino", 2080],
-      ["Toxina Botulínica Full Face Masculino", 2310],
+      ["Toxina Botulínica Full Face Feminino", 2150],
+      ["Toxina Botulínica Full Face Masculino", 2390],
       ["Toxina Botulínica Face + Masseter (F)", 2520],
       ["Toxina Botulínica Face + Masseter (M)", 2630],
       ["Toxina Botulínica Olhos (F)", 940],
@@ -202,8 +202,8 @@ const secoes = [
    {
     titulo: "FOTONA STARWALKER- Remoção de Pigmento",
     itens: [
-      ["Remoção de Pigmento (2 sessões)", 2100],
-      ["Remoção de Pigmento (4 sessões)", 4000],
+      ["Remoção de Pigmento (2 sessões)", 1800],
+      ["Remoção de Pigmento (4 sessões)", 3500],
       
     ]
     },
@@ -267,7 +267,7 @@ const secoes = [
       ["FOTONA- TENSOR BODY 1D (02 sessões)", 4000],
       ["FOTONA- TENSOR BODY 2D", 2500],
       ["FOTONA- TENSOR BODY 2D (02 sessões)", 4900],      
-      ["FOTONA- BODY LIFT PRIME (02 sessões + 1 ATRIA)", 5900],
+      ["FOTONA- BODY LIFT PRIME (Volnewmer + FOTONA + ATRIA)", 5900],
     ]
   }, 
 
@@ -318,8 +318,8 @@ const secoes = [
     titulo: "PROTOCOLOS GLUTEOS",
     itens: [
       ["Praia Brava Plus", 17600],
-      ["Praia Brava 1", 11550],
-      ["Praia Brava 2", 14300],
+      ["Praia Brava 1", 13000],
+      ["Praia Brava 2", 15000],
       ["Praia Brava 3", 16000],
       ["PREENCHIMENTO DE GLÚTEO", 14850], 
    ]
