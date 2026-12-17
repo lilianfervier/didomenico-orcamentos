@@ -232,6 +232,7 @@ const secoes = [
       ["FOTONA- 4D GLOW", 4800],
       ["FOTONA- Face Lift", 4800],
       ["FOTONA- Face Lift + NeckLift", 5000],
+      ["FOTONA- V Contour (NeckLift + Terço médio)", 3500],
       ["FOTONA- 2D", 2200],
       ["FOTONA- 1D", 1500],
       ["FOTONA- VectorLift", 2300],
